@@ -76,6 +76,21 @@
         .whatsapp-float {
             animation: softPulse 3s infinite;
         }
+        /* Smooth hover dropdown menus */
+        .nav-dropdown {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transform: translateY(4px);
+            transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s ease;
+        }
+        .group:hover .nav-dropdown,
+        .group:focus-within .nav-dropdown {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
     </style>
 </head>
 <body class="antialiased selection:bg-gold/20 selection:text-slateNavy">
@@ -122,12 +137,73 @@
 
                 <!-- Desktop Journey-Based Navigation -->
                 <nav class="hidden lg:flex items-center space-x-7">
-                    <a href="#visit" class="text-sm font-medium text-slate-700 hover:text-gold transition-colors" data-i18n="nav_visit">Visit Us</a>
-                    <a href="#pathways" class="text-sm font-medium text-slate-700 hover:text-gold transition-colors" data-i18n="nav_explore">Explore</a>
-                    <a href="#connect-groups" class="text-sm font-medium text-slate-700 hover:text-gold transition-colors" data-i18n="nav_connect">Connect Groups</a>
-                    <a href="#leadership" class="text-sm font-medium text-slate-700 hover:text-gold transition-colors" data-i18n="nav_leadership">Leadership</a>
-                    <a href="#events" class="text-sm font-medium text-slate-700 hover:text-gold transition-colors" data-i18n="nav_events">Events</a>
-                    <button onclick="openGivingModal()" class="text-sm font-semibold text-white bg-slateNavy hover:bg-gold transition-colors px-5 py-2.5 rounded-full shadow-sm" data-i18n="nav_give">Give</button>
+                    <!-- VISIT US Dropdown Menu -->
+                    <div class="relative group py-2">
+                        <a href="#visit" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-slateNavy group-hover:text-gold transition-colors">
+                            <span data-i18n="nav_visit">VISIT US</span>
+                        </a>
+                        <div class="nav-dropdown absolute left-0 top-full pt-1 w-60 z-50">
+                            <div class="bg-white shadow-xl border border-slate-100 py-2">
+                                <a href="#visit" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_services">Services (Kebaktian)</a>
+                                <a href="https://maps.google.com/?q=Inanam+Sentral+Kota+Kinabalu+Sabah" target="_blank" rel="noopener noreferrer" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_getting">Getting To GAKB</a>
+                                <a href="#leadership" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_who">Who We Are (Kepimpinan)</a>
+                                <a href="#home" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_believe">What We Believe</a>
+                                <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_events">Upcoming Events</a>
+                                <a href="#connect" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_connect_link">Connect (Hubungi)</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EXPLORE Dropdown Menu -->
+                    <div class="relative group py-2">
+                        <button type="button" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-slateNavy group-hover:text-gold transition-colors">
+                            <span data-i18n="nav_explore">EXPLORE</span>
+                        </button>
+                        <div class="nav-dropdown absolute left-0 top-full pt-1 w-60 z-50">
+                            <div class="bg-white shadow-xl border border-slate-100 py-2">
+                                <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_new_faith">New To Faith</a>
+                                <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_alpha">Alpha / Kursus Asas</a>
+                                <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_alpha_youth">Alpha Youth (Belia)</a>
+                                <a href="#connect-groups" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_bible">How To Read The Bible</a>
+                                <a href="#sermons" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_talks">Talks &amp; Sermons (Khotbah)</a>
+                                <a href="#home" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_worship">GAKB Worship (Pujian)</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CONNECT Dropdown Menu -->
+                    <div class="relative group py-2">
+                        <a href="#connect-groups" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-slateNavy group-hover:text-gold transition-colors">
+                            <span data-i18n="nav_connect">CONNECT</span>
+                        </a>
+                        <div class="nav-dropdown absolute left-0 top-full pt-1 w-64 z-50">
+                            <div class="bg-white shadow-xl border border-slate-100 py-2">
+                                <a href="#connect-groups" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_communities">Communities in GAKB</a>
+                                <a href="#connect-groups" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_connect">Connect Groups (Kumpulan Sel)</a>
+                                <a href="#connect" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_prayer">Prayer Request (Doa)</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GROW Dropdown Menu (Hover) -->
+                    <div class="relative group py-2">
+                        <button type="button" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-slateNavy group-hover:text-gold transition-colors">
+                            <span data-i18n="nav_grow">GROW</span>
+                        </button>
+                        <div class="nav-dropdown absolute left-0 top-full pt-1 w-64 z-50">
+                            <div class="bg-white shadow-xl border border-slate-100 py-2">
+                                <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_baptism">Baptism (Pembaptisan)</a>
+                                <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_confirm">Confirmation (Penetapan)</a>
+                                <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_marriage">Marriage Prep (Perkahwinan)</a>
+                                <a href="#connect-groups" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_connect">Connect Groups (Kumpulan Sel)</a>
+                                <a href="#leadership" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_leadership">Leadership &amp; PCC</a>
+                                <a href="#connect" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_prayer">Prayer Request (Doa)</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#leadership" class="text-xs font-bold uppercase tracking-wider text-slateNavy hover:text-gold transition-colors" data-i18n="nav_leadership">SERVE</a>
+                    <button onclick="openGivingModal()" class="text-xs font-bold uppercase tracking-wider text-slateNavy hover:text-gold transition-colors" data-i18n="nav_give">GIVE</button>
                 </nav>
 
                 <!-- Right Controls: Language Switcher & Mobile Menu -->
@@ -150,10 +226,17 @@
         <div id="mobile-menu" class="hidden lg:hidden bg-cream border-t border-slate-200/70 px-4 pt-3 pb-6 shadow-lg">
             <div class="flex flex-col space-y-2">
                 <a href="#visit" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_visit">Visit Us</a>
-                <a href="#pathways" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_explore">Explore</a>
-                <a href="#connect-groups" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_connect">Connect Groups</a>
-                <a href="#leadership" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_leadership">Leadership</a>
                 <a href="#events" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_events">Events</a>
+                <a href="#connect-groups" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_connect">Connect Groups</a>
+                <!-- Mobile Grow Sub-links -->
+                <div class="px-4 py-2 bg-warmGray/60 rounded-xl space-y-1.5">
+                    <p class="text-xs font-bold uppercase tracking-wider text-gold mb-1" data-i18n="nav_grow">Grow</p>
+                    <a href="#events" onclick="toggleMobileMenu()" class="block py-1 text-sm font-medium text-slate-700" data-i18n="dd_baptism">Baptism (Pembaptisan)</a>
+                    <a href="#events" onclick="toggleMobileMenu()" class="block py-1 text-sm font-medium text-slate-700" data-i18n="dd_confirm">Confirmation (Penetapan)</a>
+                    <a href="#events" onclick="toggleMobileMenu()" class="block py-1 text-sm font-medium text-slate-700" data-i18n="dd_marriage">Marriage Prep (Perkahwinan)</a>
+                    <a href="#connect" onclick="toggleMobileMenu()" class="block py-1 text-sm font-medium text-slate-700" data-i18n="dd_prayer">Prayer Request (Doa)</a>
+                </div>
+                <a href="#leadership" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_leadership">Leadership</a>
                 <button onclick="toggleMobileMenu(); openGivingModal();" class="mt-2 w-full text-center font-semibold text-white bg-slateNavy hover:bg-gold transition-colors px-5 py-3 rounded-full" data-i18n="nav_give">Give</button>
             </div>
         </div>
@@ -514,7 +597,7 @@
             <div class="bg-warmGray rounded-2xl p-6 border border-slate-200/70">
                 <p class="text-xs font-semibold uppercase tracking-wider text-gold mb-2" data-i18n="role_pcc">PCC Members (Ahli PCC)</p>
                 <p class="text-sm text-slateNavy font-medium leading-relaxed">
-                    Pn. Staffalda P. Dayu &bull; Pn. Marcella E. Mamat &bull; En. Junif Kangkanong &bull; Pn. Linah Yohanes
+                    Pn. Steffalda P. Dayu &bull; Pn. Marcella E. Mamat &bull; En. Junif Kangkanong &bull; Pn. Linah Yohanis
                 </p>
             </div>
             <div class="bg-warmGray rounded-2xl p-6 border border-slate-200/70">
@@ -709,16 +792,28 @@
                 nav_visit: "Visit Us",
                 nav_explore: "Explore",
                 nav_connect: "Connect Groups",
+                nav_grow: "Grow",
                 nav_leadership: "Leadership",
                 nav_events: "Events",
                 nav_give: "Give",
-                hero_badge: "Diocese of Sabah • Diosis Anglikan Sabah",
-                hero_title: "Rooted and Built Up in Christ",
-                hero_subtitle: "Building local churches across Sabah and beyond in passionate worship, powerful preaching, and equipping for effective mission and evangelism.",
-                cta_online: "Watch Online",
-                cta_inperson: "Plan Your Visit",
-                cta_bm: "BM Service",
-                visit_label: "Plan Your Visit",
+                dd_baptism: "Baptism (Pembaptisan)",
+                dd_confirm: "Confirmation (Penetapan)",
+                dd_marriage: "Marriage Prep (Perkahwinan)",
+                dd_connect: "Connect Groups (Kumpulan Sel)",
+                dd_leadership: "Leadership & PCC",
+                dd_prayer: "Prayer Request (Doa)",
+                dd_services: "Services (Kebaktian)",
+                dd_getting: "Getting To GAKB",
+                dd_who: "Who We Are (Kepimpinan)",
+                dd_believe: "What We Believe",
+                dd_events: "Upcoming Events",
+                dd_connect_link: "Connect (Hubungi)",
+                dd_new_faith: "New To Faith",
+                dd_alpha: "Alpha / Basic Course",
+                dd_alpha_youth: "Alpha Youth (Belia)",
+                dd_bible: "How To Read The Bible",
+                dd_talks: "Talks & Sermons (Khotbah)",
+                dd_worship: "GAKB Worship (Pujian)",
                 visit_title: "Service Schedule & Location",
                 venue_address: "Lot 15-18, Block C, Inanam Sentral, Mile 6 Tuaran Road, P.O. Box 904, 88450 Inanam, Kota Kinabalu, Sabah",
                 venue_address_short: "Lot 15-18, Block C, Inanam Sentral, Mile 6 Tuaran Road, P.O. Box 904, 88450 Inanam, Kota Kinabalu, Sabah",
@@ -803,16 +898,28 @@
                 nav_visit: "Lawat Kami",
                 nav_explore: "Terokai",
                 nav_connect: "Kumpulan Sel",
+                nav_grow: "Bertumbuh",
                 nav_leadership: "Kepimpinan",
                 nav_events: "Acara",
                 nav_give: "Memberi",
-                hero_badge: "Diosis Anglikan Sabah • Diocese of Sabah",
-                hero_title: "Berakar dan Dibangun dalam Kristus",
-                hero_subtitle: "Membina gereja-gereja tempatan di seluruh Sabah dan luar sempadan dalam penyembahan yang bersemangat, khutbah yang penuh kuasa dan memperlengkapkan diri untuk misi dan penginjilan yang efektif.",
-                cta_online: "Tonton Dalam Talian",
-                cta_inperson: "Rancang Lawatan",
-                cta_bm: "Ibadah BM",
-                visit_label: "Rancang Lawatan Anda",
+                dd_baptism: "Pembaptisan (Baptism)",
+                dd_confirm: "Penetapan (Confirmation)",
+                dd_marriage: "Persediaan Perkahwinan",
+                dd_connect: "Kumpulan Sel (Connect Groups)",
+                dd_leadership: "Kepimpinan & PCC",
+                dd_prayer: "Permintaan Doa",
+                dd_services: "Kebaktian (Services)",
+                dd_getting: "Cara Ke GAKB",
+                dd_who: "Siapa Kami (Kepimpinan)",
+                dd_believe: "Kepercayaan Kami",
+                dd_events: "Acara Akan Datang",
+                dd_connect_link: "Hubungi Kami",
+                dd_new_faith: "Baru Dalam Iman",
+                dd_alpha: "Alpha / Kursus Asas",
+                dd_alpha_youth: "Alpha Belia",
+                dd_bible: "Cara Membaca Alkitab",
+                dd_talks: "Khotbah & Pengajaran",
+                dd_worship: "Pujian & Penyembahan",
                 visit_title: "Jadual Kebaktian & Lokasi",
                 venue_address: "Lot 15-18, Block C, Inanam Sentral, Mile 6 Tuaran Road, P.O. Box 904, 88450 Inanam, Kota Kinabalu, Sabah",
                 venue_address_short: "Lot 15-18, Block C, Inanam Sentral, Mile 6 Tuaran Road, P.O. Box 904, 88450 Inanam, Kota Kinabalu, Sabah",
