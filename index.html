@@ -35,40 +35,18 @@
         }
     </script>
     <style>
-        /* Custom smooth transitions and subtle animations */
         body {
             background-color: #FAF9F6;
             color: #1A1A1A;
             font-family: 'Inter', sans-serif;
         }
-        .pathway-card {
-            transition: transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94), box-shadow 0.35s ease;
-        }
-        .pathway-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 20px 35px -10px rgba(30, 41, 59, 0.12);
-        }
-        .pathway-card:hover .pathway-arrow {
-            transform: translateX(4px);
-        }
-        .pathway-arrow {
-            transition: transform 0.25s ease;
-        }
         .hero-gradient {
             background: linear-gradient(135deg, rgba(15, 23, 42, 0.88) 0%, rgba(30, 41, 59, 0.72) 55%, rgba(200, 157, 84, 0.28) 100%);
         }
-        /* Active Language Toggle */
         .lang-btn.active {
             background-color: #1E293B;
             color: #FAF9F6;
         }
-        /* Tab Active State */
-        .sermon-tab.active {
-            background-color: #1E293B;
-            color: #FAF9F6;
-            border-color: #1E293B;
-        }
-        /* Subtle float for WhatsApp button */
         @keyframes softPulse {
             0%, 100% { box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35); }
             50% { box-shadow: 0 12px 28px rgba(37, 211, 102, 0.55); }
@@ -76,7 +54,6 @@
         .whatsapp-float {
             animation: softPulse 3s infinite;
         }
-        /* Smooth hover dropdown menus */
         .nav-dropdown {
             opacity: 0;
             visibility: hidden;
@@ -99,7 +76,6 @@
     <header class="sticky top-0 z-50 bg-cream/95 backdrop-blur-md border-b border-slate-200/70 transition-all duration-300">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                <!-- Church Logo / Brand -->
                 <a href="#home" class="flex items-center space-x-3 group">
                     <svg class="h-11 sm:h-12 w-auto group-hover:scale-105 transition-transform" viewBox="0 0 260 110" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GAKB Inanam Logo">
                         <defs>
@@ -113,20 +89,16 @@
                                 <stop offset="100%" stop-color="#F5A64A"/>
                             </linearGradient>
                         </defs>
-                        <!-- G -->
                         <path d="M55 28 C30 28 14 44 14 63 C14 82 30 98 55 98 C72 98 84 89 87 76 L87 58 L54 58 L54 71 L72 71 C69 80 63 85 54 85 C39 85 29 76 29 63 C29 50 39 41 55 41 C63 41 70 45 74 51 L86 41 C79 33 68 28 55 28 Z" fill="url(#gakbGradMain)"/>
-                        <!-- A + Cross -->
                         <rect x="98" y="20" width="5" height="22" rx="2" fill="#B9655C"/>
                         <rect x="91" y="26" width="19" height="4.5" rx="2" fill="#B9655C"/>
                         <path d="M68 97 L100.5 39 L135 97 L119 97 L100.5 64 L84 97 Z" fill="url(#gakbGradMain)"/>
                         <path d="M81 84 L121 84 L121 74 L81 74 Z" fill="url(#gakbGradMain)"/>
-                        <!-- Dove / K -->
                         <path d="M126 38 C134 32 146 32 152 38 L140 49 L126 38 Z" fill="url(#gakbDove)"/>
                         <circle cx="137" cy="39" r="2.2" fill="#FFFFFF"/>
                         <path d="M148 54 C172 44 188 26 196 4 C198 28 184 52 156 62 Z" fill="url(#gakbDove)"/>
                         <path d="M150 72 C176 58 198 38 208 16 C206 44 186 68 158 84 Z" fill="url(#gakbDove)"/>
                         <path d="M145 74 L170 96 L158 96 L138 78 Z" fill="none" stroke="#F6B969" stroke-width="4" stroke-linejoin="round"/>
-                        <!-- B -->
                         <path d="M188 28 L224 28 C240 28 249 36 249 48 C249 56 244 62 236 64 C246 66 252 73 252 82 C252 92 242 98 226 98 L188 98 Z M204 42 L204 58 L221 58 C229 58 233 54 233 50 C233 45 229 42 221 42 Z M204 71 L204 85 L224 85 C232 85 236 82 236 78 C236 74 232 71 224 71 Z" fill="url(#gakbGradMain)"/>
                     </svg>
                     <div class="flex flex-col">
@@ -135,9 +107,7 @@
                     </div>
                 </a>
 
-                <!-- Desktop Journey-Based Navigation -->
                 <nav class="hidden lg:flex items-center space-x-7">
-                    <!-- VISIT US Dropdown Menu -->
                     <div class="relative group py-2">
                         <a href="#visit" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-slateNavy group-hover:text-gold transition-colors">
                             <span data-i18n="nav_visit">VISIT US</span>
@@ -145,40 +115,35 @@
                         <div class="nav-dropdown absolute left-0 top-full pt-1 w-60 z-50">
                             <div class="bg-white shadow-xl border border-slate-100 py-2">
                                 <a href="#visit" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_services">Services (Kebaktian)</a>
+                                <a href="#bulletin" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_bulletin">Weekly Bulletin (Warta)</a>
                                 <a href="https://maps.google.com/?q=Inanam+Sentral+Kota+Kinabalu+Sabah" target="_blank" rel="noopener noreferrer" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_getting">Getting To GAKB</a>
                                 <a href="#leadership" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_who">Who We Are (Kepimpinan)</a>
-                                <a href="#home" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_believe">What We Believe</a>
                                 <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_events">Upcoming Events</a>
                                 <a href="#connect" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_connect_link">Connect (Hubungi)</a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- EXPLORE Dropdown Menu -->
                     <div class="relative group py-2">
                         <button type="button" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-slateNavy group-hover:text-gold transition-colors">
                             <span data-i18n="nav_explore">EXPLORE</span>
                         </button>
                         <div class="nav-dropdown absolute left-0 top-full pt-1 w-60 z-50">
                             <div class="bg-white shadow-xl border border-slate-100 py-2">
-                                <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_new_faith">New To Faith</a>
-                                <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_alpha">Alpha / Kursus Asas</a>
-                                <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_alpha_youth">Alpha Youth (Belia)</a>
+                                <a href="#bulletin" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_talks">Talks &amp; Sermons (Khotbah)</a>
+                                <a href="#bulletin" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_roster">Pelayanan Bersama</a>
                                 <a href="#connect-groups" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_bible">How To Read The Bible</a>
-                                <a href="#sermons" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_talks">Talks &amp; Sermons (Khotbah)</a>
                                 <a href="#worship-team" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_worship">GAKB Worship (Pujian)</a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- CONNECT Dropdown Menu -->
                     <div class="relative group py-2">
                         <a href="#connect-groups" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-slateNavy group-hover:text-gold transition-colors">
                             <span data-i18n="nav_connect">CONNECT</span>
                         </a>
                         <div class="nav-dropdown absolute left-0 top-full pt-1 w-64 z-50">
                             <div class="bg-white shadow-xl border border-slate-100 py-2">
-                                <a href="#connect-groups" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_communities">Communities in GAKB</a>
                                 <a href="#connect-groups" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_connect">Connect Groups (Kumpulan Sel)</a>
                                 <a href="#media-team" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_media">Media Team Ministry</a>
                                 <a href="#worship-team" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_worship_team">Praise &amp; Worship Team</a>
@@ -187,7 +152,6 @@
                         </div>
                     </div>
 
-                    <!-- GROW Dropdown Menu (Hover) -->
                     <div class="relative group py-2">
                         <button type="button" class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-slateNavy group-hover:text-gold transition-colors">
                             <span data-i18n="nav_grow">GROW</span>
@@ -197,9 +161,7 @@
                                 <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_baptism">Baptism (Pembaptisan)</a>
                                 <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_confirm">Confirmation (Penetapan)</a>
                                 <a href="#events" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_marriage">Marriage Prep (Perkahwinan)</a>
-                                <a href="#connect-groups" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_connect">Connect Groups (Kumpulan Sel)</a>
                                 <a href="#leadership" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_leadership">Leadership &amp; PCC</a>
-                                <a href="#connect" class="block px-5 py-2.5 text-sm font-bold text-slateNavy hover:bg-warmGray hover:text-gold transition-colors" data-i18n="dd_prayer">Prayer Request (Doa)</a>
                             </div>
                         </div>
                     </div>
@@ -208,15 +170,11 @@
                     <button onclick="openGivingModal()" class="text-xs font-bold uppercase tracking-wider text-slateNavy hover:text-gold transition-colors" data-i18n="nav_give">GIVE</button>
                 </nav>
 
-                <!-- Right Controls: Language Switcher & Mobile Menu -->
                 <div class="flex items-center space-x-3">
-                    <!-- Bilingual EN | BM Switcher -->
                     <div class="inline-flex items-center bg-warmGray p-1 rounded-full border border-slate-200/80" role="group" aria-label="Language Switcher">
                         <button id="btn-en" onclick="setLanguage('en')" class="lang-btn active text-xs font-semibold px-3 py-1.5 rounded-full transition-all">EN</button>
                         <button id="btn-bm" onclick="setLanguage('bm')" class="lang-btn text-xs font-semibold px-3 py-1.5 rounded-full text-slate-600 hover:text-slateNavy transition-all">BM</button>
                     </div>
-
-                    <!-- Mobile Hamburger Button -->
                     <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-lg text-slateNavy hover:bg-warmGray transition-colors" aria-label="Open menu">
                         <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
                     </button>
@@ -224,22 +182,14 @@
             </div>
         </div>
 
-        <!-- Mobile Dropdown Navigation -->
         <div id="mobile-menu" class="hidden lg:hidden bg-cream border-t border-slate-200/70 px-4 pt-3 pb-6 shadow-lg">
             <div class="flex flex-col space-y-2">
                 <a href="#visit" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_visit">Visit Us</a>
+                <a href="#bulletin" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="dd_bulletin">Weekly Bulletin</a>
                 <a href="#events" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_events">Events</a>
                 <a href="#connect-groups" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_connect">Connect Groups</a>
                 <a href="#media-team" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="dd_media">Media Team Ministry</a>
                 <a href="#worship-team" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="dd_worship_team">Praise &amp; Worship Team</a>
-                <!-- Mobile Grow Sub-links -->
-                <div class="px-4 py-2 bg-warmGray/60 rounded-xl space-y-1.5">
-                    <p class="text-xs font-bold uppercase tracking-wider text-gold mb-1" data-i18n="nav_grow">Grow</p>
-                    <a href="#events" onclick="toggleMobileMenu()" class="block py-1 text-sm font-medium text-slate-700" data-i18n="dd_baptism">Baptism (Pembaptisan)</a>
-                    <a href="#events" onclick="toggleMobileMenu()" class="block py-1 text-sm font-medium text-slate-700" data-i18n="dd_confirm">Confirmation (Penetapan)</a>
-                    <a href="#events" onclick="toggleMobileMenu()" class="block py-1 text-sm font-medium text-slate-700" data-i18n="dd_marriage">Marriage Prep (Perkahwinan)</a>
-                    <a href="#connect" onclick="toggleMobileMenu()" class="block py-1 text-sm font-medium text-slate-700" data-i18n="dd_prayer">Prayer Request (Doa)</a>
-                </div>
                 <a href="#leadership" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-base font-medium text-slate-800 hover:bg-warmGray" data-i18n="nav_leadership">Leadership</a>
                 <button onclick="toggleMobileMenu(); openGivingModal();" class="mt-2 w-full text-center font-semibold text-white bg-slateNavy hover:bg-gold transition-colors px-5 py-3 rounded-full" data-i18n="nav_give">Give</button>
             </div>
@@ -248,7 +198,6 @@
 
     <!-- ==================== HERO SECTION ==================== -->
     <section id="home" class="relative min-h-[82vh] flex items-center justify-center overflow-hidden">
-        <!-- Background Image with warm fallback -->
         <img src="https://images.unsplash.com/photo-1510590337019-5ef8d3d32116?auto=format&fit=crop&w=1920&q=80" 
              onerror="this.onerror=null; this.src='https://placehold.co/1920x1080/1E293B/FAF9F6?text=Welcome+Home';"
              alt="Church Worship Gathering" 
@@ -261,7 +210,6 @@
                 <span data-i18n="hero_badge">Diocese of Sabah • Diosis Anglikan Sabah</span>
             </span>
 
-            <!-- Editable Church Name Headline -->
             <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold leading-tight tracking-tight mb-6" data-i18n="hero_title">
                 Rooted and Built Up in Christ
             </h1>
@@ -269,19 +217,18 @@
                 Building local churches across Sabah and beyond in passionate worship, powerful preaching, and equipping for effective mission and evangelism.
             </p>
 
-            <!-- Quick-Access Pill / Card Buttons -->
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="#visit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-gold hover:bg-goldDark text-slateNavy font-semibold text-sm sm:text-base transition-all shadow-lg hover:shadow-xl">
                     <i class="fa-solid fa-location-dot"></i>
                     <span data-i18n="cta_inperson">Plan Your Visit</span>
                 </a>
-                <a href="#sermons" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/30 text-white font-semibold text-sm sm:text-base transition-all">
-                    <i class="fa-solid fa-play"></i>
-                    <span data-i18n="cta_online">Watch Online</span>
+                <a href="#bulletin" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/30 text-white font-semibold text-sm sm:text-base transition-all">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span data-i18n="cta_bulletin">3 Jan Bulletin</span>
                 </a>
-                <a href="#sermons" onclick="switchSermonTab('bm')" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-slateNavy/80 hover:bg-slateNavy border border-gold/40 text-gold font-semibold text-sm sm:text-base transition-all">
-                    <i class="fa-solid fa-globe"></i>
-                    <span data-i18n="cta_bm">BM Service</span>
+                <a href="#connect-groups" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-slateNavy/80 hover:bg-slateNavy border border-gold/40 text-gold font-semibold text-sm sm:text-base transition-all">
+                    <i class="fa-solid fa-people-group"></i>
+                    <span data-i18n="cta_bm">Connect Groups</span>
                 </a>
             </div>
         </div>
@@ -307,7 +254,6 @@
                 </div>
             </div>
 
-            <!-- Service Time & Office Cards -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/60 hover:border-gold/50 transition-colors">
                     <div class="w-10 h-10 rounded-xl bg-slateNavy/10 text-slateNavy flex items-center justify-center mb-3">
@@ -348,81 +294,166 @@
         </div>
     </section>
 
+    <!-- ==================== WEEKLY BULLETIN (3 JANUARI 2027 • KRISMAS 2) ==================== -->
+    <section id="bulletin" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-2" data-i18n="bul_label">Warta Mingguan • 3 Januari 2027 (Krismas 2)</p>
+            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-slateNavy mb-3" data-i18n="bul_title">Menghidupi Kesyukuran</h2>
+            <p class="text-slate-600 text-sm sm:text-base" data-i18n="bul_scripture">Petikan Alkitab: <strong>Kolose 3:12–17</strong> &bull; <strong>Yohanes 12:1–8</strong> &nbsp;|&nbsp; Mesej dari <strong>Revd. Aaron Chang</strong></p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-7 mb-10">
+            <!-- Sermon Outline & Collect -->
+            <div class="lg:col-span-2 bg-white rounded-3xl p-7 sm:p-9 border border-slate-200/70 shadow-sm space-y-6">
+                <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-100">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-gold" data-i18n="bul_msg_tag">Mesej Mingguan</span>
+                        <h3 class="font-serif text-2xl font-semibold text-slateNavy mt-0.5" data-i18n="bul_msg_title">Melangkah dengan Hati yang Bersyukur</h3>
+                    </div>
+                    <span class="px-3 py-1 rounded-full bg-cream border border-slate-200 text-xs font-semibold text-slateNavy">3 Jan 2027</span>
+                </div>
+
+                <p class="text-slate-600 text-sm leading-relaxed" data-i18n="bul_intro">
+                    Kesukaran atau permulaan tahun baharu 2027 mengingatkan kita untuk menjalani hidup yang berkenan kepada Allah. Kesyukuran yang sejati bukan sekadar ucapan terima kasih, tetapi membawa perubahan dalam kehidupan.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div class="bg-cream rounded-2xl p-4 border border-slate-200/60">
+                        <p class="text-xs font-bold text-gold uppercase mb-1">1. Kolose 3:12–13</p>
+                        <p class="text-sm font-semibold text-slateNavy" data-i18n="pt1_title">Memulihkan Hubungan melalui Pengampunan</p>
+                    </div>
+                    <div class="bg-cream rounded-2xl p-4 border border-slate-200/60">
+                        <p class="text-xs font-bold text-gold uppercase mb-1">2. Kolose 3:14–15</p>
+                        <p class="text-sm font-semibold text-slateNavy" data-i18n="pt2_title">Membina Hubungan melalui Kasih</p>
+                    </div>
+                    <div class="bg-cream rounded-2xl p-4 border border-slate-200/60">
+                        <p class="text-xs font-bold text-gold uppercase mb-1">3. Kolose 3:16–17; Yoh 12:1–8</p>
+                        <p class="text-sm font-semibold text-slateNavy" data-i18n="pt3_title">Mempersembahkan Kehidupan sebagai Penyembahan</p>
+                    </div>
+                </div>
+
+                <div class="bg-slateNavy text-white rounded-2xl p-5">
+                    <p class="text-xs font-bold uppercase tracking-wider text-gold mb-1.5" data-i18n="collect_label">Doa Kolekta • Minggu Kedua selepas Krismas</p>
+                    <p class="text-xs sm:text-sm text-slate-200 italic leading-relaxed" data-i18n="collect_text">
+                        "Bapa di syurga, Anak-Mu yang sangat diberkati telah mengongsikan kehidupan manusiawi di Nazaret: tolonglah kami untuk hidup sebagai keluarga yang suci, bersatu di dalam kasih dan ketaatan, serta bawalah kami sehingga akhirnya ke rumah syurgawi; melalui Yesus Kristus Tuhan kami. Amin."
+                    </p>
+                </div>
+            </div>
+
+            <!-- Doa Syafaat (Intercessions) -->
+            <div class="bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/70 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-2.5 mb-4 pb-3 border-b border-slate-100">
+                        <div class="w-9 h-9 rounded-xl bg-gold/15 text-goldDark flex items-center justify-center">
+                            <i class="fa-solid fa-hands-praying"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-slateNavy text-lg" data-i18n="intercession_title">Doa Syafaat</h3>
+                    </div>
+                    <ol class="space-y-3 text-sm text-slate-600 list-decimal list-inside leading-relaxed">
+                        <li data-i18n="pr1">Berdoa agar Tuhan memimpin kehidupan kita sepanjang tahun 2027.</li>
+                        <li data-i18n="pr2">Berdoa agar kita saling mengampuni, mengasihi dan menghargai.</li>
+                        <li data-i18n="pr3">Berdoa agar jemaat semakin bertumbuh dalam iman dan setia melayani Tuhan.</li>
+                        <li data-i18n="pr4">Berdoa agar kehidupan kita menjadi berkat kepada orang lain.</li>
+                        <li data-i18n="pr5">Calon peperiksaan SPM tahun 2026: <strong>Odelia, Eriannne, Dellson, Aeron Chaze Imanuel</strong>.</li>
+                    </ol>
+                </div>
+                <a href="#connect" class="mt-6 inline-flex items-center justify-center gap-2 w-full py-2.5 rounded-full bg-cream hover:bg-slateNavy text-slateNavy hover:text-white border border-slate-200 text-xs font-bold uppercase tracking-wider transition-colors" data-i18n="btn_submit_prayer_short">
+                    Submit Prayer Request
+                </a>
+            </div>
+        </div>
+
+        <!-- Pelayanan Bersama (Service Roster) & Stewardship Summary -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+            <!-- Pelayanan Bersama Table -->
+            <div class="lg:col-span-3 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/70 shadow-sm overflow-x-auto">
+                <h3 class="font-display font-bold text-slateNavy text-lg mb-4" data-i18n="roster_title">Pelayanan Bersama (3 &amp; 10 Januari 2027)</h3>
+                <table class="w-full text-sm text-left border-collapse min-w-[460px]">
+                    <thead>
+                        <tr class="bg-slateNavy text-white text-xs uppercase tracking-wider">
+                            <th class="py-3 px-4 rounded-tl-xl">Pelayan</th>
+                            <th class="py-3 px-4">3 Januari 2027</th>
+                            <th class="py-3 px-4 rounded-tr-xl">10 Januari 2027</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100 text-slate-700">
+                        <tr><td class="py-2.5 px-4 font-medium">Pemimpin Kebaktian</td><td class="py-2.5 px-4">Wdn. Johnboy Wong</td><td class="py-2.5 px-4">Wdn. Jamal Rampagas</td></tr>
+                        <tr><td class="py-2.5 px-4 font-medium">Perjamuan Suci</td><td class="py-2.5 px-4">Pn. Norine M.E</td><td class="py-2.5 px-4">Pn. Lydia Chang</td></tr>
+                        <tr><td class="py-2.5 px-4 font-medium">Pemimpin Lagu</td><td class="py-2.5 px-4">Pn. Leonora Elsie</td><td class="py-2.5 px-4">En. Wilson Alban</td></tr>
+                        <tr><td class="py-2.5 px-4 font-medium">Back-up ( Vokalis )</td><td class="py-2.5 px-4">Pn. Melianie M, En. Junif K</td><td class="py-2.5 px-4">Cik Jerrena, Pn. Malisah S</td></tr>
+                        <tr><td class="py-2.5 px-4 font-medium">Pembacaan Pertama</td><td class="py-2.5 px-4">Pn. Christina Wong (Kolose 3: 12-17)</td><td class="py-2.5 px-4">En. Wilson Alban</td></tr>
+                        <tr><td class="py-2.5 px-4 font-medium">Pembacaan Injil</td><td class="py-2.5 px-4">Wdn. Johnboy Wong (Yohanes 12 : 1-8)</td><td class="py-2.5 px-4">Wdn. Jamal Rampagas</td></tr>
+                        <tr><td class="py-2.5 px-4 font-medium">Penyambut Tetamu</td><td class="py-2.5 px-4">Kumpulan Agape (PIC: Pn. Helda)</td><td class="py-2.5 px-4">Kumpulan Joy (PIC: Pn. Hasnita)</td></tr>
+                        <tr><td class="py-2.5 px-4 font-medium">Soundman</td><td class="py-2.5 px-4">Warry / Jaffry</td><td class="py-2.5 px-4">Warry / Jaffry</td></tr>
+                        <tr><td class="py-2.5 px-4 font-medium">Pengkhotbah</td><td class="py-2.5 px-4">Revd. Aaron Chang</td><td class="py-2.5 px-4">Revd. Aaron Chang</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
     <!-- ==================== UPCOMING EVENTS & NOTICES (JAN 2027) ==================== -->
-    <section id="events" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-2xl mx-auto mb-14">
-            <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-2" data-i18n="events_label">What's On • Warta Gereja</p>
-            <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-slateNavy mb-4" data-i18n="events_title">Upcoming Events &amp; 2027 Notices</h2>
-        </div>
-
-        <!-- Office Holiday Banner -->
-        <div class="mb-10 bg-amber-50 border border-amber-200/80 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center gap-4">
-            <div class="w-11 h-11 rounded-xl bg-gold/20 text-goldDark flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-calendar-xmark text-lg"></i>
-            </div>
-            <div class="flex-1">
-                <h3 class="font-display font-bold text-slateNavy text-base" data-i18n="notice_holiday_title">Church Office Holiday Notice</h3>
-                <p class="text-slate-600 text-sm mt-1" data-i18n="notice_holiday_desc">Pastor &amp; family on leave: <strong>28 Dec 2026 – 2 Jan 2027</strong> &nbsp;|&nbsp; Church staff on leave: <strong>26 Dec 2026 – 2 Jan 2027</strong>.</p>
-            </div>
-        </div>
-
-        <!-- Main January 2027 Events -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-7 mb-10">
-            <!-- Event 1: Ordination -->
-            <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/70 shadow-sm hover:shadow-lg transition-shadow flex flex-col">
-                <div class="h-44 bg-gradient-to-br from-slateNavy to-slate-700 p-6 flex flex-col justify-between text-white">
-                    <span class="self-start px-3 py-1 rounded-full bg-gold text-slateNavy text-xs font-bold uppercase" data-i18n="ev1_date">18 Jan 2027 • Mon, 7:30 PM</span>
-                    <h3 class="font-serif text-xl sm:text-2xl font-semibold" data-i18n="ev1_title">Ordination of Deacons &amp; Priests</h3>
-                </div>
-                <div class="p-6 flex-1 flex flex-col justify-between">
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6" data-i18n="ev1_desc">Join the Diocese of Sabah for the Ordination Service at All Saints' Cathedral, Kota Kinabalu. All are welcome to attend and pray for the candidates.</p>
-                    <button onclick="openRsvpToast('ev1')" class="w-full py-2.5 rounded-full border border-slateNavy text-slateNavy hover:bg-slateNavy hover:text-white font-semibold text-sm transition-colors" data-i18n="btn_rsvp">Save the Date</button>
-                </div>
+    <section id="events" class="py-20 sm:py-24 bg-warmGray/60 border-y border-slate-200/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-2" data-i18n="events_label">What's On • Warta Gereja</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-slateNavy mb-4" data-i18n="events_title">Upcoming Events &amp; 2027 Notices</h2>
             </div>
 
-            <!-- Event 2: Retreat & Conference -->
-            <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/70 shadow-sm hover:shadow-lg transition-shadow flex flex-col">
-                <div class="h-44 bg-gradient-to-br from-amber-800 to-gold p-6 flex flex-col justify-between text-white">
-                    <span class="self-start px-3 py-1 rounded-full bg-white text-slateNavy text-xs font-bold uppercase" data-i18n="ev2_date">19–21 Jan 2027 • Tue–Thu</span>
-                    <h3 class="font-serif text-xl sm:text-2xl font-semibold" data-i18n="ev2_title">Clergy, Pastor &amp; Evangelist Retreat</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-7 mb-10">
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/70 shadow-sm hover:shadow-lg transition-shadow flex flex-col">
+                    <div class="h-44 bg-gradient-to-br from-slateNavy to-slate-700 p-6 flex flex-col justify-between text-white">
+                        <span class="self-start px-3 py-1 rounded-full bg-gold text-slateNavy text-xs font-bold uppercase" data-i18n="ev1_date">18 Jan 2027 • Isnin, 7:30 mlm</span>
+                        <h3 class="font-serif text-xl sm:text-2xl font-semibold" data-i18n="ev1_title">Kebaktian Pentahbisan Diakon dan Paderi</h3>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6" data-i18n="ev1_desc">Tempat: Katedral All Saints, Kota Kinabalu. Jemaat dijemput hadir dan mendoakan para calon pentahbisan.</p>
+                        <button onclick="openRsvpToast('ev1')" class="w-full py-2.5 rounded-full border border-slateNavy text-slateNavy hover:bg-slateNavy hover:text-white font-semibold text-sm transition-colors" data-i18n="btn_rsvp">Save the Date</button>
+                    </div>
                 </div>
-                <div class="p-6 flex-1 flex flex-col justify-between">
-                    <p class="text-slate-600 text-sm leading-relaxed mb-6" data-i18n="ev2_desc">Annual Retreat &amp; Conference for clergy, pastors, and evangelists. Please keep our church leaders in your prayers during this time of renewal.</p>
-                    <button onclick="openRsvpToast('ev2')" class="w-full py-2.5 rounded-full border border-slateNavy text-slateNavy hover:bg-slateNavy hover:text-white font-semibold text-sm transition-colors" data-i18n="btn_rsvp">Pray With Us</button>
+
+                <div class="bg-white rounded-2xl overflow-hidden border border-slate-200/70 shadow-sm hover:shadow-lg transition-shadow flex flex-col">
+                    <div class="h-44 bg-gradient-to-br from-amber-800 to-gold p-6 flex flex-col justify-between text-white">
+                        <span class="self-start px-3 py-1 rounded-full bg-white text-slateNavy text-xs font-bold uppercase" data-i18n="ev2_date">19–21 Jan 2027 • Selasa–Khamis</span>
+                        <h3 class="font-serif text-xl sm:text-2xl font-semibold" data-i18n="ev2_title">Retreat &amp; Konferensi Paderi, Pastor &amp; Penginjil</h3>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <p class="text-slate-600 text-sm leading-relaxed mb-6" data-i18n="ev2_desc">Retreat &amp; Konferensi tahunan bagi paderi, pastor dan penginjil. Marilah kita mendoakan para pemimpin gereja kita.</p>
+                        <button onclick="openRsvpToast('ev2')" class="w-full py-2.5 rounded-full border border-slateNavy text-slateNavy hover:bg-slateNavy hover:text-white font-semibold text-sm transition-colors" data-i18n="btn_rsvp">Pray With Us</button>
+                    </div>
                 </div>
             </div>
-        </div>
 
-        <!-- 2027 Registration & Sacraments Cards -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center mb-4">
-                    <i class="fa-solid fa-water"></i>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-water"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-slateNavy text-lg mb-2" data-i18n="reg_baptism_title">Baptism (Pembaptisan)</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed" data-i18n="reg_baptism_desc">Members wishing to be baptized or to have their children baptized may obtain the baptism form from an usher, cell leader, or church staff.</p>
                 </div>
-                <h3 class="font-display font-bold text-slateNavy text-lg mb-2" data-i18n="reg_baptism_title">Baptism (Pembaptisan)</h3>
-                <p class="text-slate-600 text-sm leading-relaxed" data-i18n="reg_baptism_desc">Members wishing to be baptized or to have their children baptized may obtain the baptism form from an usher, cell leader, or church staff.</p>
-            </div>
 
-            <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center mb-4">
-                    <i class="fa-solid fa-dove"></i>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-dove"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-slateNavy text-lg mb-2" data-i18n="reg_confirm_title">Confirmation 2027</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed" data-i18n="reg_confirm_desc">Open to members aged <strong>13 and above</strong> who have been baptized. Please collect the registration form from an usher, cell leader, or church staff.</p>
                 </div>
-                <h3 class="font-display font-bold text-slateNavy text-lg mb-2" data-i18n="reg_confirm_title">Confirmation 2027</h3>
-                <p class="text-slate-600 text-sm leading-relaxed" data-i18n="reg_confirm_desc">Open to members aged <strong>13 and above</strong> who have been baptized. Please collect the registration form from an usher, cell leader, or church staff.</p>
-            </div>
 
-            <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center mb-4">
-                    <i class="fa-solid fa-ring"></i>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm">
+                    <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-ring"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-slateNavy text-lg mb-2" data-i18n="reg_marriage_title">Marriage Preparation 2027</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed" data-i18n="reg_marriage_desc">Set your date early and meet the Vicar at least <strong>6 months in advance</strong>. No weddings during <strong>Lent (11 Feb – 27 Mar)</strong> &amp; <strong>Advent (28 Nov – 25 Dec)</strong>.</p>
                 </div>
-                <h3 class="font-display font-bold text-slateNavy text-lg mb-2" data-i18n="reg_marriage_title">Marriage Preparation 2027</h3>
-                <p class="text-slate-600 text-sm leading-relaxed" data-i18n="reg_marriage_desc">Set your date early and meet the Vicar at least <strong>6 months in advance</strong>. No weddings during <strong>Lent (11 Feb – 27 Mar)</strong> &amp; <strong>Advent (28 Nov – 25 Dec)</strong>.</p>
             </div>
         </div>
     </section>
 
     <!-- ==================== CONNECT GROUPS (KUMPULAN SEL) DIRECTORY ==================== -->
-    <section id="connect-groups" class="py-20 bg-white border-y border-slate-200/70">
+    <section id="connect-groups" class="py-20 bg-white border-b border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-2xl mx-auto mb-14">
                 <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-2" data-i18n="cg_label">Bersama Dalam Sel, Bersedia Untuk Melayani</p>
@@ -431,7 +462,6 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-                <!-- TIP -->
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/70 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-goldDark text-[11px] font-bold uppercase mb-2">TIP</span>
@@ -443,7 +473,6 @@
                         <a href="tel:0168109006" class="px-3 py-2 rounded-xl bg-slateNavy hover:bg-gold text-white text-xs transition-colors" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
                     </div>
                 </div>
-                <!-- Nountun -->
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/70 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-goldDark text-[11px] font-bold uppercase mb-2">Nountun</span>
@@ -455,7 +484,6 @@
                         <a href="tel:0128143747" class="px-3 py-2 rounded-xl bg-slateNavy hover:bg-gold text-white text-xs transition-colors" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
                     </div>
                 </div>
-                <!-- Ibu -->
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/70 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-goldDark text-[11px] font-bold uppercase mb-2">Ibu</span>
@@ -467,7 +495,6 @@
                         <a href="tel:0135438150" class="px-3 py-2 rounded-xl bg-slateNavy hover:bg-gold text-white text-xs transition-colors" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
                     </div>
                 </div>
-                <!-- Bapa -->
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/70 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-goldDark text-[11px] font-bold uppercase mb-2">Bapa</span>
@@ -479,7 +506,6 @@
                         <a href="tel:0178903806" class="px-3 py-2 rounded-xl bg-slateNavy hover:bg-gold text-white text-xs transition-colors" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
                     </div>
                 </div>
-                <!-- Belia -->
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/70 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-goldDark text-[11px] font-bold uppercase mb-2">Belia</span>
@@ -491,7 +517,6 @@
                         <a href="tel:01131448550" class="px-3 py-2 rounded-xl bg-slateNavy hover:bg-gold text-white text-xs transition-colors" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
                     </div>
                 </div>
-                <!-- ITT 1&2 -->
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/70 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-goldDark text-[11px] font-bold uppercase mb-2">ITT 1&amp;2</span>
@@ -503,7 +528,6 @@
                         <a href="tel:01136371377" class="px-3 py-2 rounded-xl bg-slateNavy hover:bg-gold text-white text-xs transition-colors" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
                     </div>
                 </div>
-                <!-- Sirulihan -->
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/70 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-goldDark text-[11px] font-bold uppercase mb-2">Sirulihan</span>
@@ -515,7 +539,6 @@
                         <a href="tel:0107724495" class="px-3 py-2 rounded-xl bg-slateNavy hover:bg-gold text-white text-xs transition-colors" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
                     </div>
                 </div>
-                <!-- Tatahan -->
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/70 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-goldDark text-[11px] font-bold uppercase mb-2">Tatahan</span>
@@ -527,7 +550,6 @@
                         <a href="tel:0143555456" class="px-3 py-2 rounded-xl bg-slateNavy hover:bg-gold text-white text-xs transition-colors" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
                     </div>
                 </div>
-                <!-- Kitobu -->
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/70 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-goldDark text-[11px] font-bold uppercase mb-2">Kitobu</span>
@@ -539,7 +561,6 @@
                         <a href="tel:01127870244" class="px-3 py-2 rounded-xl bg-slateNavy hover:bg-gold text-white text-xs transition-colors" aria-label="Call"><i class="fa-solid fa-phone"></i></a>
                     </div>
                 </div>
-                <!-- Kionsom -->
                 <div class="bg-cream rounded-2xl p-5 border border-slate-200/70 flex flex-col justify-between">
                     <div>
                         <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/15 text-goldDark text-[11px] font-bold uppercase mb-2">Kionsom</span>
@@ -566,33 +587,22 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
                 <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                    <div class="w-11 h-11 rounded-xl bg-slateNavy/10 text-slateNavy flex items-center justify-center mb-4">
-                        <i class="fa-solid fa-display text-lg"></i>
-                    </div>
+                    <div class="w-11 h-11 rounded-xl bg-slateNavy/10 text-slateNavy flex items-center justify-center mb-4"><i class="fa-solid fa-display text-lg"></i></div>
                     <h3 class="font-display font-bold text-slateNavy text-base mb-1.5" data-i18n="media_r1_title">Projection &amp; Lyrics</h3>
                     <p class="text-slate-600 text-xs leading-relaxed" data-i18n="media_r1_desc">Managing Sunday worship slides, Bible verses, and church announcements on screen.</p>
                 </div>
-
                 <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                    <div class="w-11 h-11 rounded-xl bg-gold/15 text-goldDark flex items-center justify-center mb-4">
-                        <i class="fa-solid fa-sliders text-lg"></i>
-                    </div>
+                    <div class="w-11 h-11 rounded-xl bg-gold/15 text-goldDark flex items-center justify-center mb-4"><i class="fa-solid fa-sliders text-lg"></i></div>
                     <h3 class="font-display font-bold text-slateNavy text-base mb-1.5" data-i18n="media_r2_title">Sound &amp; Audio</h3>
                     <p class="text-slate-600 text-xs leading-relaxed" data-i18n="media_r2_desc">Balancing microphones, instruments, and audio clarity for in-person worship.</p>
                 </div>
-
                 <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                    <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center mb-4">
-                        <i class="fa-solid fa-video text-lg"></i>
-                    </div>
+                    <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center mb-4"><i class="fa-solid fa-video text-lg"></i></div>
                     <h3 class="font-display font-bold text-slateNavy text-base mb-1.5" data-i18n="media_r3_title">Livestream &amp; Video</h3>
                     <p class="text-slate-600 text-xs leading-relaxed" data-i18n="media_r3_desc">Operating cameras and streaming sermons so homebound members can join online.</p>
                 </div>
-
                 <div class="bg-white rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                    <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center mb-4">
-                        <i class="fa-solid fa-camera text-lg"></i>
-                    </div>
+                    <div class="w-11 h-11 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center mb-4"><i class="fa-solid fa-camera text-lg"></i></div>
                     <h3 class="font-display font-bold text-slateNavy text-base mb-1.5" data-i18n="media_r4_title">Photography &amp; Social Media</h3>
                     <p class="text-slate-600 text-xs leading-relaxed" data-i18n="media_r4_desc">Capturing church moments and designing posters to share upcoming events.</p>
                 </div>
@@ -618,33 +628,22 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
                 <div class="bg-cream rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                    <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
-                        <i class="fa-solid fa-microphone-lines text-lg"></i>
-                    </div>
+                    <div class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4"><i class="fa-solid fa-microphone-lines text-lg"></i></div>
                     <h3 class="font-display font-bold text-slateNavy text-base mb-1.5" data-i18n="pw_r1_title">Vocals &amp; Worship Leaders</h3>
                     <p class="text-slate-600 text-xs leading-relaxed" data-i18n="pw_r1_desc">Guiding the church in singing hymns and contemporary songs of praise.</p>
                 </div>
-
                 <div class="bg-cream rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                    <div class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center mb-4">
-                        <i class="fa-solid fa-guitar text-lg"></i>
-                    </div>
+                    <div class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center mb-4"><i class="fa-solid fa-guitar text-lg"></i></div>
                     <h3 class="font-display font-bold text-slateNavy text-base mb-1.5" data-i18n="pw_r2_title">Musicians &amp; Band</h3>
                     <p class="text-slate-600 text-xs leading-relaxed" data-i18n="pw_r2_desc">Keyboardists, guitarists, bassists, and drummers serving together in harmony.</p>
                 </div>
-
                 <div class="bg-cream rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                    <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
-                        <i class="fa-solid fa-music text-lg"></i>
-                    </div>
+                    <div class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4"><i class="fa-solid fa-music text-lg"></i></div>
                     <h3 class="font-display font-bold text-slateNavy text-base mb-1.5" data-i18n="pw_r3_title">Choir &amp; Backup Singers</h3>
                     <p class="text-slate-600 text-xs leading-relaxed" data-i18n="pw_r3_desc">Supporting Sunday worship and special festive services with joyful harmonies.</p>
                 </div>
-
                 <div class="bg-cream rounded-2xl p-6 border border-slate-200/70 shadow-sm">
-                    <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center mb-4">
-                        <i class="fa-solid fa-calendar-check text-lg"></i>
-                    </div>
+                    <div class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center mb-4"><i class="fa-solid fa-calendar-check text-lg"></i></div>
                     <h3 class="font-display font-bold text-slateNavy text-base mb-1.5" data-i18n="pw_r4_title">Weekly Practice</h3>
                     <p class="text-slate-600 text-xs leading-relaxed" data-i18n="pw_r4_desc">Regular rehearsals to prepare songs, prayerfully and excellently, before Sunday.</p>
                 </div>
@@ -719,7 +718,6 @@
     <section id="connect" class="py-20 bg-warmGray border-y border-slate-200/70">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
-                <!-- Prayer Request Form -->
                 <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/60">
                     <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-2" data-i18n="prayer_label">We Are Here With You</p>
                     <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-slateNavy mb-3" data-i18n="prayer_title">Submit a Prayer Request</h2>
@@ -742,9 +740,7 @@
                     </div>
                 </div>
 
-                <!-- Weekly Newsletter & Giving Quick Card -->
                 <div class="flex flex-col gap-6">
-                    <!-- Newsletter Box -->
                     <div class="bg-slateNavy text-white rounded-3xl p-8 sm:p-10 shadow-sm flex-1 flex flex-col justify-center">
                         <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-2" data-i18n="news_label">Stay Updated</p>
                         <h2 class="font-serif text-2xl sm:text-3xl font-semibold mb-3" data-i18n="news_title">Weekly Pastor's Note</h2>
@@ -756,7 +752,6 @@
                         <p id="newsletter-confirmation" class="hidden mt-3 text-xs text-emerald-300" data-i18n="news_success">Thank you for subscribing! Check your inbox this Friday.</p>
                     </div>
 
-                    <!-- Giving / Memberi Quick Card -->
                     <div class="bg-white rounded-3xl p-8 border border-slate-200/60 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
                         <div>
                             <h3 class="font-display font-bold text-slateNavy text-lg mb-1" data-i18n="give_card_title">Tithes &amp; Offering</h3>
@@ -773,24 +768,13 @@
     <section class="py-20 bg-white text-center border-t border-slate-200/70">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-14 md:gap-8">
-                <!-- Column 1: Visit Us -->
                 <div class="flex flex-col items-center">
                     <h2 class="font-display font-bold text-2xl sm:text-3xl text-charcoal tracking-tight mb-7" data-i18n="cta_visit_heading">Visit Us</h2>
-
                     <div class="flex flex-col items-center gap-3.5 mb-7">
-                        <a href="https://maps.google.com/?q=Inanam+Sentral+Kota+Kinabalu+Sabah" target="_blank" rel="noopener noreferrer"
-                           class="w-48 py-3 px-5 rounded-full bg-[#1C1C1C] hover:bg-gold text-white hover:text-slateNavy text-[11px] font-bold uppercase tracking-wider transition-colors shadow-sm"
-                           data-i18n="cta_btn_address">OUR ADDRESS</a>
-
-                        <a href="#visit"
-                           class="w-56 py-3 px-5 rounded-full bg-[#1C1C1C] hover:bg-gold text-white hover:text-slateNavy text-[11px] font-bold uppercase tracking-wider transition-colors shadow-sm"
-                           data-i18n="cta_btn_times">OUR SERVICE TIMES</a>
-
-                        <a href="#connect"
-                           class="w-56 py-3 px-5 rounded-full bg-[#1C1C1C] hover:bg-gold text-white hover:text-slateNavy text-[11px] font-bold uppercase tracking-wider transition-colors shadow-sm"
-                           data-i18n="cta_btn_connect">CONNECT WITH US</a>
+                        <a href="https://maps.google.com/?q=Inanam+Sentral+Kota+Kinabalu+Sabah" target="_blank" rel="noopener noreferrer" class="w-48 py-3 px-5 rounded-full bg-[#1C1C1C] hover:bg-gold text-white hover:text-slateNavy text-[11px] font-bold uppercase tracking-wider transition-colors shadow-sm" data-i18n="cta_btn_address">OUR ADDRESS</a>
+                        <a href="#visit" class="w-56 py-3 px-5 rounded-full bg-[#1C1C1C] hover:bg-gold text-white hover:text-slateNavy text-[11px] font-bold uppercase tracking-wider transition-colors shadow-sm" data-i18n="cta_btn_times">OUR SERVICE TIMES</a>
+                        <a href="#connect" class="w-56 py-3 px-5 rounded-full bg-[#1C1C1C] hover:bg-gold text-white hover:text-slateNavy text-[11px] font-bold uppercase tracking-wider transition-colors shadow-sm" data-i18n="cta_btn_connect">CONNECT WITH US</a>
                     </div>
-
                     <div class="flex items-center justify-center gap-2 text-sm font-medium text-charcoal mb-6">
                         <a href="tel:088436395" class="hover:text-gold transition-colors" data-i18n="cta_hotline">Hotline</a>
                         <span class="text-slate-400">|</span>
@@ -798,26 +782,18 @@
                         <span class="text-slate-400">|</span>
                         <a href="https://wa.me/60146790803?text=Hello%20GAKB%20Inanam" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">WhatsApp</a>
                     </div>
-
                     <div class="flex items-center justify-center gap-2.5">
-                        <a href="https://www.instagram.com/gakb.inanam?hvrq=dXB0ejFqOXN4OGFz" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full bg-[#1C1C1C] hover:bg-gold text-white flex items-center justify-center text-sm transition-colors">
-                            <i class="fa-brands fa-instagram"></i>
-                        </a>
-                        <a href="https://www.facebook.com/share/1LMLygQAi1/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-full bg-[#1C1C1C] hover:bg-gold text-white flex items-center justify-center text-sm transition-colors">
-                            <i class="fa-brands fa-facebook-f"></i>
-                        </a>
-                        <a href="https://wa.me/60146790803?text=Hello%20GAKB%20Inanam" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-[#1C1C1C] hover:bg-gold text-white flex items-center justify-center text-sm transition-colors">
-                            <i class="fa-brands fa-whatsapp"></i>
-                        </a>
+                        <a href="https://www.instagram.com/gakb.inanam?hvrq=dXB0ejFqOXN4OGFz" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 rounded-full bg-[#1C1C1C] hover:bg-gold text-white flex items-center justify-center text-sm transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/share/1LMLygQAi1/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 rounded-full bg-[#1C1C1C] hover:bg-gold text-white flex items-center justify-center text-sm transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://wa.me/60146790803?text=Hello%20GAKB%20Inanam" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-[#1C1C1C] hover:bg-gold text-white flex items-center justify-center text-sm transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
                     </div>
                 </div>
 
-                <!-- Column 2: About Us -->
                 <div class="flex flex-col items-center">
                     <h2 class="font-display font-bold text-2xl sm:text-3xl text-charcoal tracking-tight mb-7" data-i18n="col_about_heading">About Us</h2>
                     <ul class="space-y-4 text-sm font-medium text-charcoal">
                         <li><a href="#leadership" class="hover:text-gold transition-colors" data-i18n="ab_who">Who We Are</a></li>
-                        <li><a href="#home" class="hover:text-gold transition-colors" data-i18n="ab_believe">What We Believe</a></li>
+                        <li><a href="#bulletin" class="hover:text-gold transition-colors" data-i18n="dd_bulletin">Weekly Bulletin</a></li>
                         <li><a href="#connect" class="hover:text-gold transition-colors" data-i18n="ab_care">Pastoral Care</a></li>
                         <li><a href="#events" class="hover:text-gold transition-colors" data-i18n="ab_services">Pastoral Services</a></li>
                         <li><a href="#connect-groups" class="hover:text-gold transition-colors" data-i18n="ab_cg">Connect Groups</a></li>
@@ -826,7 +802,6 @@
                     </ul>
                 </div>
 
-                <!-- Column 3: Resources -->
                 <div class="flex flex-col items-center">
                     <h2 class="font-display font-bold text-2xl sm:text-3xl text-charcoal tracking-tight mb-7" data-i18n="col_res_heading">Resources</h2>
                     <ul class="space-y-4 text-sm font-medium text-charcoal">
@@ -888,6 +863,7 @@
                     <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-4" data-i18n="footer_links">Quick Links</h4>
                     <ul class="space-y-2 text-sm">
                         <li><a href="#visit" class="hover:text-gold transition-colors" data-i18n="nav_visit">Visit Us</a></li>
+                        <li><a href="#bulletin" class="hover:text-gold transition-colors" data-i18n="dd_bulletin">Weekly Bulletin</a></li>
                         <li><a href="#connect-groups" class="hover:text-gold transition-colors" data-i18n="nav_connect">Connect Groups</a></li>
                         <li><a href="#leadership" class="hover:text-gold transition-colors" data-i18n="nav_leadership">Leadership</a></li>
                         <li><button onclick="openGivingModal()" class="hover:text-gold transition-colors" data-i18n="nav_give">Give</button></li>
@@ -921,14 +897,11 @@
     <!-- ==================== GIVING / MEMBERI MODAL ==================== -->
     <div id="giving-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-slateNavy/70 backdrop-blur-sm p-4">
         <div class="bg-white rounded-3xl max-w-lg w-full p-7 sm:p-9 shadow-2xl relative">
-            <button onclick="closeGivingModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-warmGray hover:bg-slate-200 flex items-center justify-center text-slateNavy transition-colors" aria-label="Close">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
+            <button onclick="closeGivingModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-warmGray hover:bg-slate-200 flex items-center justify-center text-slateNavy transition-colors" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
             <p class="text-xs font-semibold uppercase tracking-widest text-gold mb-1" data-i18n="give_modal_label">Generosity</p>
             <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-slateNavy mb-2" data-i18n="give_modal_title">Tithes &amp; Offering</h3>
             <p class="text-slate-600 text-sm mb-6" data-i18n="give_modal_desc">Thank you for partnering generously with our church mission. Please use the bank details or DuitNow QR below:</p>
 
-            <!-- Bank Details Box -->
             <div class="bg-cream rounded-2xl p-5 border border-slate-200/80 mb-5 space-y-2.5 text-sm">
                 <div class="flex justify-between gap-2"><span class="text-slate-500" data-i18n="bank_name_lbl">Bank:</span><span class="font-semibold text-slateNavy text-right">Public Bank Berhad</span></div>
                 <div class="flex justify-between gap-2"><span class="text-slate-500" data-i18n="acct_name_lbl">Account Name:</span><span class="font-semibold text-slateNavy text-right">The Church Of The Risen Christ</span></div>
@@ -936,19 +909,14 @@
                     <span class="text-slate-500" data-i18n="acct_no_lbl">Account No:</span>
                     <div class="flex items-center gap-2">
                         <span id="account-number-text" class="font-mono font-bold text-slateNavy text-base">3170310206</span>
-                        <button onclick="copyAccountNumber()" class="px-3 py-1 rounded-full bg-slateNavy hover:bg-gold text-white text-xs font-semibold transition-colors" title="Copy account number">
-                            <i class="fa-regular fa-copy mr-1"></i><span data-i18n="btn_copy">Copy</span>
-                        </button>
+                        <button onclick="copyAccountNumber()" class="px-3 py-1 rounded-full bg-slateNavy hover:bg-gold text-white text-xs font-semibold transition-colors"><i class="fa-regular fa-copy mr-1"></i><span data-i18n="btn_copy">Copy</span></button>
                     </div>
                 </div>
                 <div class="flex justify-between gap-2"><span class="text-slate-500" data-i18n="ref_lbl">Reference:</span><span class="font-medium text-slateNavy text-right" data-i18n="ref_val">Tithe / Offering / Missions</span></div>
             </div>
 
-            <!-- DuitNow QR Placeholder -->
             <div class="flex flex-col items-center justify-center p-5 rounded-2xl border-2 border-dashed border-gold/50 bg-gold/5 text-center">
-                <div class="w-32 h-32 rounded-xl bg-white shadow-sm flex items-center justify-center mb-3 border border-slate-200">
-                    <i class="fa-solid fa-qrcode text-5xl text-slateNavy"></i>
-                </div>
+                <div class="w-32 h-32 rounded-xl bg-white shadow-sm flex items-center justify-center mb-3 border border-slate-200"><i class="fa-solid fa-qrcode text-5xl text-slateNavy"></i></div>
                 <span class="text-xs font-bold text-slateNavy uppercase tracking-wider">THE CHURCH OF THE RISEN C</span>
                 <span class="text-[11px] text-slate-500 mt-1" data-i18n="qr_hint">DuitNow QR Placeholder — replace with church QR image</span>
             </div>
@@ -968,9 +936,7 @@
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
-    <!-- ==================== BILINGUAL TRANSLATION & INTERACTIVITY SCRIPT ==================== -->
     <script>
-        // Complete EN & BM Translation Dictionary
         const translations = {
             en: {
                 church_name: "GAKB Inanam",
@@ -986,14 +952,11 @@
                 hero_title: "Rooted and Built Up in Christ",
                 hero_subtitle: "Building local churches across Sabah and beyond in passionate worship, powerful preaching, and equipping for effective mission and evangelism.",
                 cta_inperson: "Plan Your Visit",
-                cta_online: "Watch Online",
-                cta_bm: "BM Service",
+                cta_bulletin: "3 Jan Bulletin",
+                cta_bm: "Connect Groups",
                 visit_label: "Plan Your Visit",
-                dd_baptism: "Baptism (Pembaptisan)",
-                dd_confirm: "Confirmation (Penetapan)",
-                dd_marriage: "Marriage Prep (Perkahwinan)",
-                dd_communities: "Communities in GAKB",
-                dd_connect: "Connect Groups (Kumpulan Sel)",
+                dd_bulletin: "Weekly Bulletin (Warta)",
+                dd_roster: "Pelayanan Bersama",
                 dd_media: "Media Team Ministry",
                 dd_worship_team: "Praise & Worship Team",
                 dd_leadership: "Leadership & PCC",
@@ -1001,15 +964,15 @@
                 dd_services: "Services (Kebaktian)",
                 dd_getting: "Getting To GAKB",
                 dd_who: "Who We Are (Kepimpinan)",
-                dd_believe: "What We Believe",
                 dd_events: "Upcoming Events",
                 dd_connect_link: "Connect (Hubungi)",
-                dd_new_faith: "New To Faith",
-                dd_alpha: "Alpha / Basic Course",
-                dd_alpha_youth: "Alpha Youth (Belia)",
                 dd_bible: "How To Read The Bible",
                 dd_talks: "Talks & Sermons (Khotbah)",
                 dd_worship: "GAKB Worship (Pujian)",
+                dd_baptism: "Baptism (Pembaptisan)",
+                dd_confirm: "Confirmation (Penetapan)",
+                dd_marriage: "Marriage Prep (Perkahwinan)",
+                dd_connect: "Connect Groups (Kumpulan Sel)",
                 visit_title: "Service Schedule & Location",
                 venue_address: "Lot 15-18, Block C, Inanam Sentral, Mile 6 Tuaran Road, P.O. Box 904, 88450 Inanam, Kota Kinabalu, Sabah",
                 venue_address_short: "Lot 15-18, Block C, Inanam Sentral, Mile 6 Tuaran Road, P.O. Box 904, 88450 Inanam, Kota Kinabalu, Sabah",
@@ -1023,16 +986,34 @@
                 svc_sel_title: "Connect Groups",
                 svc_sel_time: "10 Neighbourhood Groups",
                 svc_sel_desc: "Fellowship & discipleship across Inanam",
+                bul_label: "Weekly Bulletin • 3 January 2027 (Christmas 2)",
+                bul_title: "Living in Gratitude (Menghidupi Kesyukuran)",
+                bul_scripture: "Readings: <strong>Colossians 3:12–17</strong> &bull; <strong>John 12:1–8</strong> &nbsp;|&nbsp; Message by <strong>Revd. Aaron Chang</strong>",
+                bul_msg_tag: "Weekly Message",
+                bul_msg_title: "Stepping Forward with a Thankful Heart",
+                bul_intro: "Entering 2027 reminds us to live lives pleasing to God. True gratitude is more than words—it transforms relationships and worship.",
+                pt1_title: "Restoring Relationships through Forgiveness",
+                pt2_title: "Building Relationships through Love",
+                pt3_title: "Offering Our Lives as Worship",
+                collect_label: "Collect • Second Sunday of Christmas",
+                collect_text: "\"Father in heaven, your blessed Son shared our human life in Nazareth: help us to live as a holy family, united in love and obedience, and bring us at last to your heavenly home; through Jesus Christ our Lord. Amen.\"",
+                intercession_title: "Intercessions (Doa Syafaat)",
+                pr1: "Pray for God's guidance throughout 2027.",
+                pr2: "Pray that we forgive, love, and value one another.",
+                pr3: "Pray for the congregation to grow in faith and serve faithfully.",
+                pr4: "Pray that our lives be a blessing to others.",
+                pr5: "SPM 2026 candidates: <strong>Odelia, Eriannne, Dellson, Aeron Chaze Imanuel</strong>.",
+                btn_submit_prayer_short: "Submit Prayer Request",
+                roster_title: "Service Roster (3 & 10 January 2027)",
+                steward_title: "Stewardship (27 Dec 2026)",
                 events_label: "What's On • Warta Gereja",
                 events_title: "Upcoming Events & 2027 Notices",
-                notice_holiday_title: "Church Office Holiday Notice",
-                notice_holiday_desc: "Pastor & family on leave: <strong>28 Dec 2026 – 2 Jan 2027</strong> &nbsp;|&nbsp; Church staff on leave: <strong>26 Dec 2026 – 2 Jan 2027</strong>.",
                 ev1_date: "18 Jan 2027 • Mon, 7:30 PM",
                 ev1_title: "Ordination of Deacons & Priests",
-                ev1_desc: "Join the Diocese of Sabah for the Ordination Service at All Saints' Cathedral, Kota Kinabalu. All are welcome to attend and pray for the candidates.",
+                ev1_desc: "Venue: All Saints' Cathedral, Kota Kinabalu. All are welcome to attend and pray for the candidates.",
                 ev2_date: "19–21 Jan 2027 • Tue–Thu",
                 ev2_title: "Clergy, Pastor & Evangelist Retreat",
-                ev2_desc: "Annual Retreat & Conference for clergy, pastors, and evangelists. Please keep our church leaders in your prayers during this time of renewal.",
+                ev2_desc: "Annual Retreat & Conference for clergy, pastors, and evangelists. Please keep our church leaders in your prayers.",
                 reg_baptism_title: "Baptism (Pembaptisan)",
                 reg_baptism_desc: "Members wishing to be baptized or to have their children baptized may obtain the baptism form from an usher, cell leader, or church staff.",
                 reg_confirm_title: "Confirmation 2027",
@@ -1103,7 +1084,6 @@
                 cta_email: "Email",
                 col_about_heading: "About Us",
                 ab_who: "Who We Are",
-                ab_believe: "What We Believe",
                 ab_care: "Pastoral Care",
                 ab_services: "Pastoral Services",
                 ab_cg: "Connect Groups",
@@ -1148,14 +1128,11 @@
                 hero_title: "Berakar dan Dibangun Dalam Kristus",
                 hero_subtitle: "Membina gereja tempatan di seluruh Sabah dan sekitarnya melalui penyembahan yang bersemangat, khotbah yang berkuasa, serta pemperlengkapan bagi misi dan penginjilan yang berkesan.",
                 cta_inperson: "Rancang Lawatan Anda",
-                cta_online: "Tonton Dalam Talian",
-                cta_bm: "Kebaktian BM",
+                cta_bulletin: "Warta 3 Jan",
+                cta_bm: "Kumpulan Sel",
                 visit_label: "Rancang Lawatan Anda",
-                dd_baptism: "Pembaptisan (Baptism)",
-                dd_confirm: "Penetapan (Confirmation)",
-                dd_marriage: "Persediaan Perkahwinan",
-                dd_communities: "Komuniti di GAKB",
-                dd_connect: "Kumpulan Sel (Connect Groups)",
+                dd_bulletin: "Warta Mingguan",
+                dd_roster: "Pelayanan Bersama",
                 dd_media: "Pelayanan Pasukan Media",
                 dd_worship_team: "Pasukan Pujian & Penyembahan",
                 dd_leadership: "Kepimpinan & PCC",
@@ -1163,15 +1140,15 @@
                 dd_services: "Kebaktian (Services)",
                 dd_getting: "Cara Ke GAKB",
                 dd_who: "Siapa Kami (Kepimpinan)",
-                dd_believe: "Kepercayaan Kami",
                 dd_events: "Acara Akan Datang",
                 dd_connect_link: "Hubungi Kami",
-                dd_new_faith: "Baru Dalam Iman",
-                dd_alpha: "Alpha / Kursus Asas",
-                dd_alpha_youth: "Alpha Belia",
                 dd_bible: "Cara Membaca Alkitab",
                 dd_talks: "Khotbah & Pengajaran",
                 dd_worship: "Pujian & Penyembahan",
+                dd_baptism: "Pembaptisan (Baptism)",
+                dd_confirm: "Penetapan (Confirmation)",
+                dd_marriage: "Persediaan Perkahwinan",
+                dd_connect: "Kumpulan Sel (Connect Groups)",
                 visit_title: "Jadual Kebaktian & Lokasi",
                 venue_address: "Lot 15-18, Block C, Inanam Sentral, Mile 6 Tuaran Road, P.O. Box 904, 88450 Inanam, Kota Kinabalu, Sabah",
                 venue_address_short: "Lot 15-18, Block C, Inanam Sentral, Mile 6 Tuaran Road, P.O. Box 904, 88450 Inanam, Kota Kinabalu, Sabah",
@@ -1185,14 +1162,32 @@
                 svc_sel_title: "Kumpulan Sel",
                 svc_sel_time: "10 Kumpulan Kejiranan",
                 svc_sel_desc: "Persekutuan & pemuridan di sekitar Inanam",
+                bul_label: "Warta Mingguan • 3 Januari 2027 (Krismas 2)",
+                bul_title: "Menghidupi Kesyukuran",
+                bul_scripture: "Petikan Alkitab: <strong>Kolose 3:12–17</strong> &bull; <strong>Yohanes 12:1–8</strong> &nbsp;|&nbsp; Mesej dari <strong>Revd. Aaron Chang</strong>",
+                bul_msg_tag: "Mesej Mingguan",
+                bul_msg_title: "Melangkah dengan Hati yang Bersyukur",
+                bul_intro: "Tahun baharu 2027 mengingatkan kita untuk menjalani kehidupan yang berkenan kepada Allah. Kesyukuran yang sejati bukan sekadar ucapan terima kasih, tetapi membawa perubahan dalam kehidupan.",
+                pt1_title: "Memulihkan Hubungan melalui Pengampunan",
+                pt2_title: "Membina Hubungan melalui Kasih",
+                pt3_title: "Mempersembahkan Kehidupan sebagai Penyembahan",
+                collect_label: "Doa Kolekta • Minggu Kedua selepas Krismas",
+                collect_text: "\"Bapa di syurga, Anak-Mu yang sangat diberkati telah mengongsikan kehidupan manusiawi di Nazaret: tolonglah kami untuk hidup sebagai keluarga yang suci, bersatu di dalam kasih dan ketaatan, serta bawalah kami sehingga akhirnya ke rumah syurgawi; melalui Yesus Kristus Tuhan kami. Amin.\"",
+                intercession_title: "Doa Syafaat",
+                pr1: "Berdoa agar Tuhan memimpin kehidupan kita sepanjang tahun 2027.",
+                pr2: "Berdoa agar kita saling mengampuni, mengasihi dan menghargai.",
+                pr3: "Berdoa agar jemaat semakin bertumbuh dalam iman dan setia melayani Tuhan.",
+                pr4: "Berdoa agar kehidupan kita menjadi berkat kepada orang lain.",
+                pr5: "Calon peperiksaan SPM tahun 2026: <strong>Odelia, Eriannne, Dellson, Aeron Chaze Imanuel</strong>.",
+                btn_submit_prayer_short: "Hantar Permintaan Doa",
+                roster_title: "Pelayanan Bersama (3 & 10 Januari 2027)",
+                steward_title: "Kesetiaan Pemberian (27 Dis 2026)",
                 events_label: "Warta Gereja • Aktiviti Terkini",
                 events_title: "Acara & Notis 2027",
-                notice_holiday_title: "Notis Cuti Pejabat Gereja",
-                notice_holiday_desc: "Paderi & keluarga bercuti: <strong>28 Dis 2026 – 2 Jan 2027</strong> &nbsp;|&nbsp; Staf gereja bercuti: <strong>26 Dis 2026 – 2 Jan 2027</strong>.",
                 ev1_date: "18 Jan 2027 • Isnin, 7:30 mlm",
                 ev1_title: "Kebaktian Pentahbisan Diakon dan Paderi",
-                ev1_desc: "Sertai Diosis Anglikan Sabah di Katedral All Saints, Kota Kinabalu. Jemaat dijemput hadir dan mendoakan para calon pentahbisan.",
-                ev2_date: "19–21 Jan 2027 • Sel–Kha",
+                ev1_desc: "Tempat: Katedral All Saints, Kota Kinabalu. Jemaat dijemput hadir dan mendoakan para calon pentahbisan.",
+                ev2_date: "19–21 Jan 2027 • Selasa–Khamis",
                 ev2_title: "Retreat & Konferensi Paderi, Pastor & Penginjil",
                 ev2_desc: "Retreat & Konferensi tahunan bagi paderi, pastor dan penginjil. Marilah kita mendoakan para pemimpin gereja kita.",
                 reg_baptism_title: "Pembaptisan",
@@ -1265,7 +1260,6 @@
                 cta_email: "E-mel",
                 col_about_heading: "Tentang Kami",
                 ab_who: "Siapa Kami",
-                ab_believe: "Kepercayaan Kami",
                 ab_care: "Penjagaan Pastoral",
                 ab_services: "Perkhidmatan Pastoral",
                 ab_cg: "Kumpulan Sel",
@@ -1303,12 +1297,8 @@
         function setLanguage(lang) {
             currentLang = lang;
             document.documentElement.lang = lang === 'bm' ? 'ms' : 'en';
-
-            // Update active button styling
             document.getElementById('btn-en').classList.toggle('active', lang === 'en');
             document.getElementById('btn-bm').classList.toggle('active', lang === 'bm');
-
-            // Translate all elements with data-i18n
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.getAttribute('data-i18n');
                 if (translations[lang][key]) {
@@ -1317,7 +1307,6 @@
             });
         }
 
-        // Mobile Menu Toggle
         function toggleMobileMenu() {
             const menu = document.getElementById('mobile-menu');
             const icon = document.getElementById('menu-icon');
@@ -1326,7 +1315,6 @@
             icon.className = isHidden ? 'fa-solid fa-xmark text-xl' : 'fa-solid fa-bars text-xl';
         }
 
-        // Giving Modal Controls
         function openGivingModal() {
             document.getElementById('giving-modal').classList.remove('hidden');
         }
@@ -1334,7 +1322,6 @@
             document.getElementById('giving-modal').classList.add('hidden');
         }
 
-        // Copy Account Number to Clipboard (iFrame-safe)
         function copyAccountNumber() {
             const acctNo = document.getElementById('account-number-text').textContent.trim();
             const tempInput = document.createElement('input');
@@ -1346,64 +1333,48 @@
 
             const toast = document.getElementById('rsvp-toast');
             const text = document.getElementById('rsvp-toast-text');
-            text.textContent = currentLang === 'en'
-                ? "Account number copied: " + acctNo
-                : "No. akaun disalin: " + acctNo;
+            text.textContent = currentLang === 'en' ? "Account number copied: " + acctNo : "No. akaun disalin: " + acctNo;
             toast.classList.remove('hidden');
             setTimeout(() => toast.classList.add('hidden'), 3000);
         }
 
-        // RSVP Toast Notification
         function openRsvpToast(eventId) {
             const toast = document.getElementById('rsvp-toast');
             const text = document.getElementById('rsvp-toast-text');
-            text.textContent = currentLang === 'en' 
-                ? "Thank you! Your RSVP interest has been noted." 
-                : "Terima kasih! Pengesahan kehadiran anda telah direkodkan.";
+            text.textContent = currentLang === 'en' ? "Thank you! Your RSVP interest has been noted." : "Terima kasih! Pengesahan kehadiran anda telah direkodkan.";
             toast.classList.remove('hidden');
             setTimeout(() => toast.classList.add('hidden'), 3500);
         }
 
-        // Prayer Request Submit Handler
         function handlePrayerSubmit(e) {
             e.preventDefault();
             document.getElementById('prayer-confirmation').classList.remove('hidden');
             e.target.reset();
         }
 
-        // Newsletter Submit Handler
         function handleNewsletterSubmit(e) {
             e.preventDefault();
             document.getElementById('newsletter-confirmation').classList.remove('hidden');
             e.target.reset();
         }
 
-        // Visitor Hit Counter (counts once per session so refreshing won't increment)
         (function updateVisitorCount() {
             const el = document.getElementById('visitor-count');
             if (!el) return;
-
             const sessionKey = 'gakb_visit_counted_v2';
             const alreadyCounted = sessionStorage.getItem(sessionKey);
             const endpoint = alreadyCounted
                 ? 'https://api.counterapi.dev/v1/gakb-inanam/visits-v2/'
                 : 'https://api.counterapi.dev/v1/gakb-inanam/visits-v2/up';
-
             fetch(endpoint)
-                .then(res => {
-                    if (!res.ok) throw new Error('Counter API error');
-                    return res.json();
-                })
+                .then(res => { if (!res.ok) throw new Error('Counter API error'); return res.json(); })
                 .then(data => {
                     if (data && typeof data.count === 'number') {
                         sessionStorage.setItem(sessionKey, '1');
                         el.textContent = data.count.toLocaleString();
-                    } else {
-                        throw new Error('Invalid count data');
-                    }
+                    } else { throw new Error('Invalid count data'); }
                 })
                 .catch(() => {
-                    // Fallback to localStorage if offline or blocked
                     let localCount = parseInt(localStorage.getItem('gakb_local_visits_v2') || '0', 10);
                     if (!alreadyCounted) {
                         localCount += 1;
