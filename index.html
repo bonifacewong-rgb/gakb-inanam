@@ -1268,11 +1268,11 @@
             const el = document.getElementById('visitor-count');
             if (!el) return;
 
-            const sessionKey = 'gakb_visit_counted';
+            const sessionKey = 'gakb_visit_counted_v2';
             const alreadyCounted = sessionStorage.getItem(sessionKey);
             const endpoint = alreadyCounted
-                ? 'https://api.counterapi.dev/v1/gakb-inanam/visits/'
-                : 'https://api.counterapi.dev/v1/gakb-inanam/visits/up';
+                ? 'https://api.counterapi.dev/v1/gakb-inanam/visits-v2/'
+                : 'https://api.counterapi.dev/v1/gakb-inanam/visits-v2/up';
 
             fetch(endpoint)
                 .then(res => {
@@ -1289,10 +1289,10 @@
                 })
                 .catch(() => {
                     // Fallback to localStorage if offline or blocked
-                    let localCount = parseInt(localStorage.getItem('gakb_local_visits') || '0', 10);
+                    let localCount = parseInt(localStorage.getItem('gakb_local_visits_v2') || '0', 10);
                     if (!alreadyCounted) {
                         localCount += 1;
-                        localStorage.setItem('gakb_local_visits', String(localCount));
+                        localStorage.setItem('gakb_local_visits_v2', String(localCount));
                         sessionStorage.setItem(sessionKey, '1');
                     }
                     el.textContent = localCount.toLocaleString();
